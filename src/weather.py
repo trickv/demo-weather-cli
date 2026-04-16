@@ -9,7 +9,7 @@ def get_weather(lat: float, lon: float) -> dict:
         params={
             "latitude": lat,
             "longitude": lon,
-            "current": "temperature_2m,wind_speed_10m,relative_humidity_2m,weather_code",
+            "current": "temperature_2m,wind_speed_10m,wind_direction_10m,relative_humidity_2m,weather_code,apparent_temperature",
         },
         timeout=10,
     )
